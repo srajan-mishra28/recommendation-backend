@@ -3,6 +3,7 @@
 A simple Spring Boot backend for a car research and recommendation platform.
 
 The goal of this project is to help a buyer move from "I don't know what to buy" to a confident shortlist by matching their preferences against a curated car dataset.
+The beauty of this app comes from the fact that it was built using AI with minimum human intervention- ready and shipped in about an hour.
 
 ## Overview
 
@@ -22,6 +23,9 @@ The application intentionally keeps the architecture simple for a take-home assi
 - Lombok
 - REST APIs
 - Docker support
+- AI
+- Codex
+- Claude
 
 ## Tech Stack
 
